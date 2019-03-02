@@ -1,4 +1,4 @@
-To create models with PBR materials to be rendered by this project, I used [blender](blender.org) together with this [.bam exporter for blender](https://github.com/tobspr/Panda3D-Bam-Exporter). [YABEE](https://github.com/09th/YABEE) can also be used.
+To create models with PBR materials to be rendered by this project, I used [blender](https://blender.org) together with this [.bam exporter for blender](https://github.com/tobspr/Panda3D-Bam-Exporter). [YABEE](https://github.com/09th/YABEE) can also be used.
 
 ## Using Bam Exporter
 Add PBR materials with the `Physically Based Shading Properties` panel that the bam exporter adds to the `Material` tab. When exporting, ensure that `Use PBS Addon` checkbox is checked.
